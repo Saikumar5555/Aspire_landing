@@ -451,7 +451,7 @@ export default function App() {
             </button>
 
             <div className={`max-md:hidden md:flex items-center gap-8 ${menuOpen ? 'max-md:!flex absolute top-[72px] left-0 right-0 bg-aspireInk/95 flex-col p-5 gap-4 border-b border-white/10' : ''}`}>
-              {[['#meet','Platform'],['#capabilities','Capabilities'],['#features','Technology'],['#about','About']].map(([href, label]) => (
+              {[['#meet','Platform'],['#capabilities','Capabilities'],['#features','Technology']].map(([href, label]) => (
                 <a key={label} href={href}
                   className="text-white/80 font-medium text-[15px] hover:text-aspireTeal transition-colors duration-200"
                   onClick={(e) => handleNavLinkClick(e, href.slice(1))}>
@@ -478,13 +478,12 @@ export default function App() {
 
           {/* Background image overlay */}
           <div className="absolute inset-0 z-0">
-            <img src="/aspire-hero-bg.png" alt="" className="w-full h-full object-cover opacity-25" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#040d1a] via-[#040d1a]/40 to-transparent"></div>
-            <div className="absolute inset-0 bg-gradient-to-r from-[#040d1a]/80 via-transparent to-[#040d1a]/40"></div>
+            <img src="/aspire-hero-bg.png" alt="" className="w-full h-full object-cover opacity-75" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#040d1a]/70 via-[#040d1a]/30 to-transparent"></div>
+            <div className="absolute inset-0 bg-gradient-to-t from-[#040d1a]/60 via-transparent to-[#040d1a]/20"></div>
           </div>
 
-          {/* Animated grid lines */}
-          <div className="absolute inset-0 z-0 bg-grid-pattern-dark opacity-20"></div>
+
 
           {/* Glowing orbs */}
           <div className="absolute top-[10%] left-[5%] w-[600px] h-[600px] rounded-full bg-aspireTeal/8 blur-[120px] pointer-events-none" style={{animation:'blob 18s infinite alternate ease-in-out'}}></div>
@@ -507,14 +506,14 @@ export default function App() {
                   </div>
 
                   {/* Headline */}
-                  <h1 className="font-montserrat font-extrabold leading-[1.08] tracking-tight text-white mb-7" style={{fontSize:'clamp(2.8rem, 5vw, 4.2rem)'}}>
-                    Airport Spatial
+                  <h1 className="font-montserrat font-extrabold leading-[1.08] tracking-tight text-white mb-7" style={{fontSize:'clamp(2rem, 3.8vw, 3.2rem)'}}>
+                    Airport Spatial Platform
                     <br/>
                     <span style={{background:'linear-gradient(90deg,#00A8CC,#00CFFF,#7EE3F5)',WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent'}}>
-                      Intelligence
+                      for Intelligent Real-time
                     </span>
                     <br/>
-                    Platform
+                    Eco-system
                   </h1>
 
                   {/* Sub */}
@@ -1137,42 +1136,7 @@ export default function App() {
           </div>
         </section>
 
-        {/* About Strip Section */}
-        <section className="bg-aspireBlue text-white/85 py-16" id="about">
-          <div className="max-w-[1200px] mx-auto px-6">
-            <div className="grid grid-cols-[1.4fr_1fr] gap-10 items-center max-md:grid-cols-1 max-md:gap-7">
-              <div className="reveal">
-                <h2 className="text-white font-montserrat text-3xl font-bold mb-5 leading-[1.25]">About MBS Tech AI</h2>
-                <p className="leading-relaxed">
-                  Headquartered in Dubai with a growing global network, MBS Tech AI builds intelligent infrastructure platforms for the next generation of aviation. ASPIRE is our flagship Airport Spatial Platform — uniting AI, IoT, and digital twins into a single operational ecosystem.
-                </p>
-              </div>
-              
-              <div className="about-contact reveal flex flex-col gap-2 font-medium">
-                <a href="mailto:info@mbstech.ai" className="text-white inline-flex items-center gap-2.5 hover:text-[#7ee3f5] transition-colors">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-                    <rect x="3" y="5" width="18" height="14" rx="2"/>
-                    <path d="M3 7l9 6 9-6"/>
-                  </svg>
-                  info@mbstech.ai
-                </a>
-                <a href="tel:+97142227307" className="text-white inline-flex items-center gap-2.5 hover:text-[#7ee3f5] transition-colors">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-                    <path d="M22 16.92V21a1 1 0 0 1-1.1 1 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 3.2 4.11 1 1 0 0 1 4.2 3h4.09a1 1 0 0 1 1 .75c.1.9.3 1.78.6 2.62a1 1 0 0 1-.23 1L8.1 8.91a16 16 0 0 0 6 6l1.54-1.55a1 1 0 0 1 1-.23c.84.3 1.72.5 2.62.6a1 1 0 0 1 .74 1z"/>
-                  </svg>
-                  +971 42227307
-                </a>
-                <a href="https://www.mbstech.ai" target="_blank" rel="noopener noreferrer" className="text-white inline-flex items-center gap-2.5 hover:text-[#7ee3f5] transition-colors">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-                    <circle cx="12" cy="12" r="9"/>
-                    <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
-                  </svg>
-                  www.mbstech.ai
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
+        {/* About Strip Section — hidden */}
 
         {/* Footer Section */}
         <footer className="bg-white text-aspireBody border-t border-aspireBorder py-16 pb-8">
@@ -1183,14 +1147,8 @@ export default function App() {
                 ASPIRE
               </div>
               <p className="text-sm leading-relaxed max-w-[340px]">
-                Airport Spatial Platform for Intelligent Real-time Ecosystems. Synchronizing physical hubs with spatial intelligence.
+                Airport Spatial Platform for Intelligent Real-time Eco-system. Synchronizing physical hubs with spatial intelligence.
               </p>
-              
-              {/* Uptime System Status badge */}
-              <div className="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-100 text-emerald-700 px-3 py-1.5 rounded-lg w-fit text-[11px] font-mono tracking-wide mt-2">
-                <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                <span>SYSTEM STATUS: ONLINE (99.98% UPTIME)</span>
-              </div>
             </div>
             
             <div className="flex flex-col gap-4">
@@ -1198,7 +1156,7 @@ export default function App() {
               <div className="flex flex-col gap-2.5 text-sm">
                 <a href="#features" className="hover:text-aspireTeal transition-colors" onClick={(e) => handleNavLinkClick(e, 'features')}>Features</a>
                 <a href="#tech" className="hover:text-aspireTeal transition-colors" onClick={(e) => handleNavLinkClick(e, 'tech')}>Technology</a>
-                <a href="#about" className="hover:text-aspireTeal transition-colors" onClick={(e) => handleNavLinkClick(e, 'about')}>About MBS Tech AI</a>
+
                 {isLoggedIn ? (
                   <a href="#" className="hover:text-aspireTeal transition-colors font-medium text-aspireTeal" onClick={(e) => { e.preventDefault(); swapPage('dashboard'); }}>Go to Cockpit</a>
                 ) : (
@@ -1257,12 +1215,19 @@ export default function App() {
 
       {/* ============ LOGIN PAGE ============ */}
       <div id="login" className={getPageClass('login')}>
-        <div className="min-h-screen flex items-center justify-center relative overflow-hidden" style={{background: 'linear-gradient(135deg, #0D1B2A 0%, #1A3C6E 50%, #0D1B2A 100%)'}}>
+        <div className="min-h-screen flex items-center justify-center relative overflow-hidden bg-aspireInk">
+          {/* Background Image */}
+          <div className="absolute inset-0 z-0">
+            <img src="/airport-login-bg.png" alt="" className="w-full h-full object-cover opacity-60" />
+            <div className="absolute inset-0 bg-gradient-to-t from-aspireInk via-aspireInk/50 to-aspireInk/30"></div>
+          </div>
+          
           {/* Background grid */}
-          <div className="absolute inset-0 bg-grid-pattern-dark opacity-30 pointer-events-none"></div>
+          <div className="absolute inset-0 z-0 bg-grid-pattern-dark opacity-30 pointer-events-none"></div>
+          
           {/* Ambient glows */}
-          <div className="absolute top-[-15%] left-[-10%] w-[500px] h-[500px] bg-aspireTeal/10 rounded-full blur-[120px] pointer-events-none"></div>
-          <div className="absolute bottom-[-15%] right-[-10%] w-[500px] h-[500px] bg-aspireBlue/20 rounded-full blur-[120px] pointer-events-none"></div>
+          <div className="absolute top-[-15%] left-[-10%] w-[500px] h-[500px] bg-aspireTeal/15 rounded-full blur-[120px] pointer-events-none z-0"></div>
+          <div className="absolute bottom-[-15%] right-[-10%] w-[500px] h-[500px] bg-aspireBlue/20 rounded-full blur-[120px] pointer-events-none z-0"></div>
 
           <div className="relative z-10 w-full max-w-[460px] px-4">
             <Card className="shadow-2xl border-white/10 bg-white/95 backdrop-blur-xl animate-card-in">
@@ -1277,7 +1242,7 @@ export default function App() {
                   Operator Portal
                 </Badge>
                 <CardDescription className="mt-2 text-aspireBody/70 text-[13px]">
-                  Airport Spatial Intelligence Platform
+                  Airport Spatial Platform for Intelligent Real-time Eco-system
                 </CardDescription>
               </CardHeader>
 
@@ -1403,7 +1368,7 @@ export default function App() {
                 {/* Footer note */}
                 <div className="mt-6 flex items-center justify-center gap-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                  <p className="text-[11px] text-aspireBody/50 font-mono">Secured by MBS Tech AI · Enterprise Auth</p>
+                  <p className="text-[11px] text-aspireBody/50 font-mono">Enterprise Auth</p>
                 </div>
               </CardContent>
             </Card>
@@ -1510,8 +1475,13 @@ export default function App() {
               )}
             </div>
           ) : (
-            <div className="flex-1 flex flex-col items-center justify-center relative bg-[#040D1A]">
-              <div className="absolute inset-0 bg-grid-pattern-dark opacity-10 pointer-events-none"></div>
+            <div className="flex-1 flex flex-col items-center justify-center relative bg-aspireInk">
+              {/* Background Image */}
+              <div className="absolute inset-0 z-0">
+                <img src="/dashboard-bg.png" alt="" className="w-full h-full object-cover opacity-60" />
+                <div className="absolute inset-0 bg-gradient-to-b from-aspireInk/90 via-aspireInk/50 to-aspireInk"></div>
+              </div>
+              <div className="absolute inset-0 z-0 bg-grid-pattern-dark opacity-30 pointer-events-none"></div>
               
               <div className="relative z-10 w-full max-w-[440px] p-8 bg-[#0D1B2A]/80 border border-white/10 rounded-xl backdrop-blur-xl shadow-2xl">
                 <div className="flex items-center justify-center gap-2 mb-2">

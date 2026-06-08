@@ -492,7 +492,7 @@ export default function App() {
           {/* Main hero content */}
           <div className="relative z-10 flex-1 flex items-center">
             <div className="max-w-[1280px] mx-auto px-8 w-full py-24 max-md:py-16">
-              <div className="grid grid-cols-[1fr_480px] gap-16 items-center max-lg:grid-cols-1 max-lg:gap-12">
+              <div className="grid grid-cols-[1fr_440px] gap-12 items-center max-lg:grid-cols-1">
 
                 {/* ── LEFT: Text Content ── */}
                 <div className="reveal">
@@ -506,13 +506,12 @@ export default function App() {
                   </div>
 
                   {/* Headline */}
-                  <h1 className="font-montserrat font-extrabold leading-[1.08] tracking-tight text-white mb-7" style={{fontSize:'clamp(2rem, 3.8vw, 3.2rem)'}}>
-                    Airport Spatial Platform
+                  <h1 className="font-montserrat font-extrabold leading-[1.08] tracking-tight text-white mb-7 lg:whitespace-nowrap" style={{fontSize:'clamp(1.6rem, 2.8vw, 2.5rem)'}}>
+                    Airport Spatial Platform for
                     <br/>
                     <span style={{background:'linear-gradient(90deg,#00A8CC,#00CFFF,#7EE3F5)',WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent'}}>
-                      for Intelligent Real-time
-                    </span>
-                    <br/>
+                      Intelligent Real-time
+                    </span>{' '}
                     Eco-system
                   </h1>
 
